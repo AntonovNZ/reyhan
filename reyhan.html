@@ -1,0 +1,105 @@
+<html>
+  <head>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script type="text/javascript">
+      google.charts.load("current", {packages:["corechart"]});
+      google.charts.setOnLoadCallback(drawAtheleisure);
+      google.charts.setOnLoadCallback(drawStreetwear);
+      google.charts.setOnLoadCallback(drawGranola);
+      google.charts.setOnLoadCallback(drawPreppy);
+      google.charts.setOnLoadCallback(drawIndie);
+      function drawAtheleisure() {
+        var data = google.visualization.arrayToDataTable([
+          ['Genre', 'Number of preference'],
+          ['International genre(s)',     2],
+          ['Country',      1],
+          ['Rap',  3],
+          ['Indie', 2],
+          ['Electronic',    1],
+          ['Pop',    1]
+        ]);
+
+        var options = {
+          title: 'Clean Girl/Atheleisure',
+          is3D: true,
+        };
+
+        var chart = new google.visualization.PieChart(document.getElementById('piechart_3d'));
+        chart.draw(data, options);
+      }
+      function drawStreetwear() {
+        var data2 = google.visualization.arrayToDataTable([
+          ['Genre', 'Number of preference'],
+          ['Pop',    3],
+          ['International genre(s)',    1],
+          ['Indie',    2],
+          ['Electronic',    1]
+        ]);
+
+        var options2 = {
+          title: 'Streetwear/Acubi',
+          is3D: true,
+        };
+
+        var chart2 = new google.visualization.PieChart(document.getElementById('piechart_3d2'));
+        chart2.draw(data2, options2);
+      }
+      function drawGranola() {
+        var data3 = google.visualization.arrayToDataTable([
+          ['Genre', 'Number of preference'],
+          ['Pop',    2],
+          ['International genre(s)',    1],
+          ['Rock',    1],
+          ['Indie',    1]
+        ]);
+
+        var options3 = {
+          title: 'Granola (Goblincore)/Cottagecore',
+          is3D: true,
+        };
+
+        var chart3 = new google.visualization.PieChart(document.getElementById('piechart_3d3'));
+        chart3.draw(data3, options3);
+      }
+      function drawPreppy() {
+        var data4 = google.visualization.arrayToDataTable([
+          ['Genre', 'Number of preference'],
+          ['Pop',    2],
+          ['Rock',    2]
+        ]);
+
+        var options4 = {
+          title: 'Preppy (00s definition)/Y2K',
+          is3D: true,
+        };
+
+        var chart4 = new google.visualization.PieChart(document.getElementById('piechart_3d4'));
+        chart4.draw(data4, options4);
+      }
+      function drawIndie() {
+        var data5 = google.visualization.arrayToDataTable([
+          ['Genre', 'Number of preference'],
+          ['Indie',    2],
+          ['International Genre(s)',    1],
+          ['Country', 1],
+          ['Pop', 1]
+        ]);
+
+        var options5 = {
+          title: 'Indie/Mermaidcore',
+          is3D: true,
+        };
+
+        var chart5 = new google.visualization.PieChart(document.getElementById('piechart_3d5'));
+        chart5.draw(data5, options5);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="piechart_3d" style="width: 900px; height: 500px;"></div>
+    <div id="piechart_3d2" style="width: 900px; height: 500px;"></div>
+    <div id="piechart_3d3" style="width: 900px; height: 500px;"></div>
+    <div id="piechart_3d4" style="width: 900px; height: 500px;"></div>
+    <div id="piechart_3d5" style="width: 900px; height: 500px;"></div>
+  </body>
+</html>
